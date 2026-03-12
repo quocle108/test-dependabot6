@@ -20,11 +20,11 @@ updates:
     assignees:
       - "quocle108"
     labels:
-      - "security"
+      - "dependencies"
     # Ignore major/minor for version updates (not security updates)
     ignore:
       - dependency-name: "*"
-        update-types: ["version-update:semver-major", "version-update:semver-minor"]
+        update-types: ["version-update:semver-patch", "version-update:semver-major", "version-update:semver-minor"]
     groups:
       # --- Security Updates (3 groups by severity) ---
       # Case 1: Patch — auto-merge after CI passes
